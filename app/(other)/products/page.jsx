@@ -29,7 +29,6 @@ const productsQuery = `*[_type == "product"] {
     }
 }`
 
-export const dynamic = "force-dynamic";
 
 export default async function Products() {
     const products = await client.fetch(productsQuery)
